@@ -28,8 +28,8 @@ jobs:
       with:
         server_address: smtp.gmail.com
         server_port: 587
-        username: youremailid@gmail.com
-        password: your app password
+        username: rishi.digitalid25@gmail.com
+        password: svgz tbbn jkbn ugeb
         subject: "CI Build Success - ${{ github.repository }}"
         body: |
           The Build For ${{ github.repository }} on branch ${{ github.ref_name }} succeded.
